@@ -1,0 +1,6 @@
+{
+  "name": "DSA Visualizer",
+  "description": "Strict monochrome Data Structure & Algorithm visualizer powered by a pure C11 execution engine over WebSockets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
